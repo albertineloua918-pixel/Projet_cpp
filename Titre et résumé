@@ -1,0 +1,20 @@
+RÉPUBLIQUE DE GUINÉE
+Université : UGANC
+Département : Informatique – NTIC
+
+
+RAPPORT SCIENTIFIQUE DE PROJET
+LICENCE 2 – PROGRAMMATION ORIENTÉE OBJET / C++
+
+
+B22
+STRUCTURES DE DONNÉES LOCK-FREE VÉRIFIABLES PAR TLA+
+Encadrant : M. Mansaré
+Année universitaire : 2026–2027
+ 
+TITRE ET LE RÉSUMÉ
+1.1 Titre du projet
+Structures de données Lock-Free vérifiables par TLA+ : conception et vérification de files concurrentes en C++20.
+1.2 Résumé (Abstract)
+Ce projet porte sur la conception d’une structure de données concurrente de type file (queue) dont les opérations peuvent être exécutées simultanément par plusieurs threads. L’objectif est d’étudier une approche lock-free, c’est-à-dire une approche qui ne repose pas sur un verrou global pour protéger chaque opération, puis de formaliser son comportement à l’aide de TLA+ et d’examiner sa linéarisabilité. Le travail associe une étude théorique, une modélisation de l’état partagé, une implémentation pédagogique en C++20 et une démarche de test. La file est retenue comme structure principale, car elle permet d’illustrer clairement les opérations d’insertion et de retrait, les interférences entre threads et l’usage d’opérations atomiques telles que compare-and-exchange (CAS). La vérification formelle porte sur les propriétés de sûreté du modèle et sur la cohérence entre les opérations concurrentes et une spécification séquentielle. Les mesures de performance et les résultats de vérification définitifs devront être obtenus lors de l’exécution effective du programme et du modèle TLC.
+Mots-clés : C++20, concurrence, structure lock-free, file concurrente, atomiques, CAS, TLA+, TLC, linéarisabilité.
